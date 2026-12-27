@@ -88,6 +88,10 @@ A comprehensive **Claude Skills Library** with 53+ production-ready skills acros
 
 An open-source marketing skills library with **55+ marketing-specific skills** covering SEO, content writing, email marketing, social media, paid advertising, analytics, growth strategy, and integrations (HubSpot, Slack, Discord, Telegram).
 
+### rankinpublic-submit
+
+Programmatic SaaS & web product directory submission skill ([`sonnet35/rankinpublic-agents`](https://github.com/sonnet35/rankinpublic-agents)) for [RankInPublic](https://rankinpublic.xyz) (DR 55) via keyless JSON API (`POST /api/agent/submit`, `/llms.txt`).
+
 ---
 
 ## Directory Structure
